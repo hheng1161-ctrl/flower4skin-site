@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://flower4skin.com/sitemap.xml
